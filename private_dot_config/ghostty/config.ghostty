@@ -10,3 +10,4 @@ keybind = ctrl+enter=unbind
 clipboard-paste-protection = false
 # use the default working directory
 window-inherit-working-directory = false
+notify-on-command-finish-action = bell,notify
