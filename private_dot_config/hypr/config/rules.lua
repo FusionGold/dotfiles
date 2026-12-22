@@ -81,16 +81,6 @@ hl.window_rule({
   pin = true,
 })
 
-hl.window_rule({
-  match = { class = "^([Gg]ame)$" },
-  immediate = true,
-})
-
-hl.window_rule({
-  match = { class = "^(steam_app.*)$" },
-  immediate = true,
-})
-
 -- Layer rules
 hl.layer_rule({
   match = { namespace = "^(.*)$" },
