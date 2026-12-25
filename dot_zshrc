@@ -109,6 +109,17 @@ zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
 # use starship's prompt
 eval "$(starship init zsh)"
 
+############
+# Keybinds #
+############
+
+# Home
+bindkey  "^[[H"   beginning-of-line
+# End
+bindkey  "^[[F"   end-of-line
+# Delete
+bindkey  "^[[3~"  delete-char
+
 ###########
 # Plugins #
 ###########
